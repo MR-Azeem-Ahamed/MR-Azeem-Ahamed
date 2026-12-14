@@ -1,3 +1,12 @@
+
+
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Iceberg&size=23&color=948B6E&center=true&vCenter=true&width=550&lines=Hi%2C+I'm+Azeem;Full+time+graphic+designer;Learning+AI+Full-Stack+development" alt="Typing SVG" />
+  </a>
+</p>
+
+
 # 💫 About Me:
 🔭 I'm currently working on bringing a graphic designer's eye to full-stack development and AI.<br>🤝 I'm looking to collaborate on projects where strong visual design meets smart engineering.<br>💬 Ask me about visual branding, design systems, and turning static designs into animations.<br>🌱 I'm currently learning end-to-end web development and machine learning fundamentals.<br>⚡ Fun fact: I like pixel drawings with color pencils and paper. ⁕ Wonder why ⁕
 
