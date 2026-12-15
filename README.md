@@ -28,6 +28,6 @@
 ![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=merko)
 
 ---
-[![](https://komarev.com/ghpvc/?username=MR-Azeem-Ahamed&icon=2&color=8)](https://visitcount.itsvg.in)
+![Profile views](https://komarev.com/ghpvc/?username=MR-Azeem-Ahamed&style=pixel&color=green)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
